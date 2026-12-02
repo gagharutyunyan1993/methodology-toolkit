@@ -7,6 +7,16 @@ caveat that Claude Code plugins have no install-time version pinning — a `/plu
 silently pulls the latest. Version numbers here are a declarative boundary, not an
 enforced one. The `v1.0.0` git tag marks the frozen pre-evidence-gate state.
 
+## [2.1.0] — 2026-12-03
+
+### Changed
+- **Final release: frozen, continued in ghorc.** Notice only, no behaviour change. The README
+  now points to the replacements (`/ghorc:method`, `ghorc:methodology-driven-thinking`,
+  `ghorc:red-team-critic`, `ghorc:evidence-scout`) and the plugin and marketplace descriptions
+  start with "Frozen; continued in ghorc." To install ghorc:
+  `claude plugin marketplace add gagharutyunyan1993/ghorc`, then
+  `claude plugin install ghorc@ghorc`.
+
 ## [2.0.2] — 2026-11-25
 
 ### Changed

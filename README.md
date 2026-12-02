@@ -1,5 +1,12 @@
 # methodology-toolkit
 
+> **Frozen; continued in ghorc.** This plugin receives no further updates. Its methods, the red-team critic and the evidence scout live on in ghorc: `/ghorc:method`, `ghorc:methodology-driven-thinking`, `ghorc:red-team-critic`, `ghorc:evidence-scout`. To install ghorc:
+>
+> ```bash
+> claude plugin marketplace add gagharutyunyan1993/ghorc
+> claude plugin install ghorc@ghorc
+> ```
+
 > Structured decision-making for Claude Code — methods applied **explicitly**, not just named.
 
 [![Validate manifests](https://github.com/gagharutyunyan1993/methodology-toolkit/actions/workflows/validate-manifests.yml/badge.svg)](https://github.com/gagharutyunyan1993/methodology-toolkit/actions/workflows/validate-manifests.yml)
